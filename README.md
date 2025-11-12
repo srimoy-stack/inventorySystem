@@ -39,7 +39,7 @@ You can set up both backend and frontend using a **single script**.
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clonegit@github.com:srimoy-stack/inventorySystem.git
 cd InventoryManagementSystem
 
 cd inventory-api
