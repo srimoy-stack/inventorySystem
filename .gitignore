@@ -1,0 +1,5 @@
+/inventory-api/vendor
+
+/inventory-frontend/node_modules
+/inventory-frontend/dist
+
